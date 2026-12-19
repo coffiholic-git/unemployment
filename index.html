@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Survival Simulator</title>
+<!-- Optional display fonts. Offline? The game falls back to Arial Narrow / Arial Black automatically. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800&family=Oswald:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="960" height="540"></canvas>   <!-- 3D world (three.js) -->
+  <canvas id="game" width="960" height="540" tabindex="0"></canvas>   <!-- HUD, menus and the 2D fallback, drawn on top -->
+</div>
+<noscript>This game needs JavaScript.</noscript>
+
+<!-- Load order matters: config -> core -> ui -> registries -> scenes -> boot.
+     Classic scripts + one global namespace (CSim) so the game runs by double-clicking
+     index.html, with no build step and no local server. -->
+<script src="js/vendor/three.min.js"></script>   <!-- three.js r152, bundled locally so the game still runs offline -->
+<script src="js/config.js"></script>
+<script src="js/core/events.js"></script>
+<script src="js/core/registry.js"></script>
+<script src="js/core/state.js"></script>
+<script src="js/core/input.js"></script>
+<script src="js/core/scene.js"></script>
+<script src="js/core/game.js"></script>
+<script src="js/ui/widgets.js"></script>
+<script src="js/ui/sprites.js"></script>
+<script src="js/items/items.js"></script>
+<script src="js/levels/level1.js"></script>
+<script src="js/levels/level1Map.js"></script>
+<script src="js/levels/campus.js"></script>
+<script src="js/levels/challenges.js"></script>
+<script src="js/systems/collision.js"></script>
+<script src="js/systems/camera.js"></script>
+<script src="js/systems/sight.js"></script>
+<script src="js/systems/nav.js"></script>
+<script src="js/systems/score.js"></script>
+<script src="js/systems/stealth.js"></script>
+<script src="js/systems/inventory.js"></script>
+<script src="js/systems/countdown.js"></script>
+<script src="js/systems/challenge.js"></script>
+<script src="js/entities/player.js"></script>
+<script src="js/entities/guard.js"></script>
+<script src="js/ui/mapRenderer.js"></script>
+<script src="js/ui/areaRenderer.js"></script>
+<script src="js/ui/hud.js"></script>
+<script src="js/ui/view3d.js"></script>
+<script src="js/scenes/mainMenu.js"></script>
+<script src="js/scenes/systemCheck.js"></script>
+<script src="js/scenes/level1.js"></script>
+<script src="js/scenes/pause.js"></script>
+<script src="js/scenes/results.js"></script>
+<script src="js/scenes/shop.js"></script>
+<script src="js/scenes/stageB.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
