@@ -2,7 +2,7 @@
  
 A 2D stealth / exploration / mini-game college survival game based on our real campus (RUAS). 
   
-## Run 
+## Run  
 Double-click `index.html` (any modern browser). No install, no server, no build step. 
  
 ## Controls 
