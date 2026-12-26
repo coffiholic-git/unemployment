@@ -1,5 +1,5 @@
 # College Survival Simulator
-
+ 
 A 2D stealth / exploration / mini-game college survival game based on our real campus (RUAS).
 
 ## Run
