@@ -10,7 +10,7 @@ WASD / arrows move, Shift runs, E hides behind cover, I opens the inventory, B o
 
 ## Test
 `node tests/phase0.test.js`, `phase1.test.js`, `phase2.test.js`, `phase3.test.js`, `phase4.test.js` (Node 16+, no dependencies)
-
+ 
 ## Docs
 - `PROJECT_STATUS.md` - current phase, checkpoint, next instruction
 - `GAME_DESIGN.md` - rules and mechanics (only what is implemented is marked as such)
