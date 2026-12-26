@@ -5,7 +5,7 @@ A 2D stealth / exploration / mini-game college survival game based on our real c
 ## Run
 Double-click `index.html` (any modern browser). No install, no server, no build step. 
 
-## Controls
+## Controls 
 WASD / arrows move, Shift runs, E hides behind cover, I opens the inventory, B opens the shop (after 100 points), Esc pauses. With a valid ID, walking into the courtyard starts Stage B: reach the named classroom before the countdown ends (walk into stairs to change floor), F3 debug overlay.
 
 ## Test
